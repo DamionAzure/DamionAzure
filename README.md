@@ -51,6 +51,8 @@
 
 ## 📊 GitHub Stats
 
+## WIP
+
 <div align="center">
 
 <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=DamionAzure&show_icons=true&theme=tokyonight&hide_border=true" />
