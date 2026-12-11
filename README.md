@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Damion 👋
+# Hi, I'm Damion
 
 **I build low-level tooling in Rust and C: shared-memory libraries, terminal and GPU graphics, and desktop apps.**
 
@@ -11,14 +11,16 @@
 
 ---
 
-## 🧑‍💻 About Me
+## About Me
 
-- 🦀 Most of my recent work is in **Rust** and **C**, with **TypeScript** for web and app front ends
-- 🧱 I like building the pieces underneath things: IPC, storage, parsers, renderers
-- 🧪 I care about tests, documented ABIs, and being upfront about what works and what doesn't
-- 🎮 Side projects include a Minecraft plugin and a terminal raycasting engine
+I'm a programmer who likes to experiment and explore things that are weird, less trodden, or otherwise general but made specific. I enjoy learning about new approaches in tech, and I often build things simply because something piqued my interest.
 
-## 🛠️ Tech Stack
+- Most of my recent work is in **Rust** and **C**, with **TypeScript** for web and app front ends
+- I like building the pieces underneath things: IPC, storage, parsers, renderers
+- I care about tests, documented ABIs, and being upfront about what works and what doesn't
+- Side projects include a Minecraft plugin and a terminal raycasting engine
+
+## Tech Stack
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
@@ -33,7 +35,7 @@
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-## 📌 Featured Projects
+## Featured Projects
 
 | Project | What it is | Tech |
 | --- | --- | --- |
@@ -49,7 +51,7 @@
 
 > A few of these (ADS, VarLed, Wakebouy, lo-suite) are marked as in development or not my current focus, and their READMEs say so up front.
 
-## 📊 Recent Activity
+## Recent Activity
 
 <div align="center">
 
@@ -63,6 +65,6 @@
 
 <div align="center">
 
-*Thanks for stopping by! ⭐ Feel free to explore my repos.*
+*Thanks for stopping by. Feel free to explore my repos.*
 
 </div>
