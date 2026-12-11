@@ -49,20 +49,15 @@
 
 > A few of these (ADS, VarLed, Wakebouy, lo-suite) are marked as in development or not my current focus, and their READMEs say so up front.
 
-## 📊 GitHub Stats
-
-## WIP
+## 📊 Recent Activity
 
 <div align="center">
 
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=DamionAzure&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DamionAzure&layout=compact&theme=tokyonight&hide_border=true" />
+[![lo-suite](https://img.shields.io/github/last-commit/DamionAzure/lo-suite?style=flat-square&label=lo-suite%20last%20commit&color=blueviolet)](https://github.com/DamionAzure/lo-suite)
+[![Huk](https://img.shields.io/github/last-commit/DamionAzure/Huk?style=flat-square&label=Huk%20last%20commit&color=blueviolet)](https://github.com/DamionAzure/Huk)
+[![ADS](https://img.shields.io/github/last-commit/DamionAzure/ADS?style=flat-square&label=ADS%20last%20commit&color=blueviolet)](https://github.com/DamionAzure/ADS)
 
 </div>
-
-## 📫 Let's Connect
-
-You can reach me through issues and discussions on any of my repos.
 
 ---
 
