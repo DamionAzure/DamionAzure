@@ -4,6 +4,30 @@
 
 Mostly Rust and C: slide editors, graphics libraries, shared-memory messaging and the tools around them. The banner is a loop of the raycaster on my portfolio, where you can drive it yourself.
 
+## About Me
+
+I'm a programmer who likes to experiment and explore things that are weird, less trodden, or otherwise general but made specific. I enjoy learning about new approaches in tech, and I often build things simply because something piqued my interest.
+
+- Most of my recent work is in **Rust** and **C**, with **TypeScript** for web and app front ends
+- I like building the pieces underneath things: IPC, storage, parsers, renderers
+- I care about tests, documented ABIs, and being upfront about what works and what doesn't
+- Side projects include a terminal raycasting engine
+
+## Tech Stack
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
 ## Projects
 
 ### ITSD
@@ -94,6 +118,27 @@ The monitoring and testing companion for ADS. It reads the real event records AD
 
 [**Source**](https://github.com/DamionAzure/Wakebouy) · [Full README](https://github.com/DamionAzure/Wakebouy#readme) · [Needs ADS](https://github.com/DamionAzure/ADS)
 
+### SINEV
+
+<sub><b>Stack:</b> Rust, C client · <b>Depends on:</b> ADS (ABI 4) · <b>Runs on:</b> Linux and Windows, tested in CI · <b>Status:</b> Works, not actively maintained</sub>
+
+<img src="./assets/sinev.svg" width="640" alt="SINEV reads an encrypted store and serves environment groups over ADS to a program holding a token">
+
+SINEV Is Not Environment Variables. Encrypted groups of environment variables, served over ADS to token holders. A small application built to explore what ADS can do.
+
+- `sinev run` starts a program with variables from one or more groups, and starts nothing unless every group is granted.
+- It trusts every process running under the same OS user, and requests cross shared memory unencrypted.
+
+<details>
+<summary>More details</summary>
+
+- Three previous versions of each group are kept, with a command to undo the last change.
+- A C client is included.
+
+</details>
+
+[**Source**](https://github.com/DamionAzure/SINEV) · [Full README](https://github.com/DamionAzure/SINEV#readme)
+
 ### VarLed
 
 <sub><b>Stack:</b> C, Python bindings, CMake · <b>Runs on:</b> Linux tested, Windows partly · <b>Status:</b> Works, not actively developed</sub>
@@ -128,3 +173,11 @@ Collects executables from separate toolchain folders such as MSYS2, LLVM and MSV
 - A `doctor` command checks and repairs the setup.
 
 [**Source**](https://github.com/DamionAzure/Huk) · [Full README](https://github.com/DamionAzure/Huk#readme)
+
+---
+
+<div align="center">
+
+*Thanks for stopping by. Feel free to explore my repos.*
+
+</div>
